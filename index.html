@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="estils.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
-<body>
+<body style="background-color: #051f2f; color: #CCC; font-family: Arial; font-size: 16px; margin: 30px;"></body>
     <header>
       <img src="imagenes/portada.webp" alt="Logo de la página" width="750" height="310">
       <nav>
@@ -59,7 +59,7 @@
 
     <table border="1">
       <thead>
-        <tr>
+        <tr>   
           <th rowspan="2">Categoría</th>
           <th rowspan="2">Herramienta de IA</th>
           <th colspan="2">Planes disponibles</th>
@@ -118,3 +118,65 @@
     <dd>Rama de la IA en la que los sistemas aprenden patrones a partir de datos.</dd>
   </dl>
 </aside>
+<section id="segunda-seccion">
+  <h2>Deja tu valoración</h2>
+
+  <form action="#" method="post">
+    <div>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" placeholder="ejemplo@gmail.com" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="ia">¿Qué IA quieres valorar?</label>
+      <select id="ia" name="ia">
+        <option value="chatgpt" selected>ChatGPT</option>
+        <option value="gemini">Gemini</option>
+        <option value="claude">Claude</option>
+      </select>
+    </div>
+
+    <br>
+
+    <div>
+      <p>¿Cómo valoras esta IA?</p>
+
+      <input type="radio" id="excelente" name="valoracion" value="excelente">
+      <label for="excelente">Excelente</label>
+
+      <input type="radio" id="buena" name="valoracion" value="buena">
+      <label for="buena">Buena</label>
+
+      <input type="radio" id="mejorable" name="valoracion" value="mejorable">
+      <label for="mejorable">Mejorable</label>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="comentario">Comentario:</label><br>
+      <textarea id="comentario" name="comentario" rows="4" cols="45" placeholder="Escribe aquí tus comentarios..."></textarea>
+    </div>
+
+    <br>
+
+    <div>
+      <input type="checkbox" id="novedades" name="novedades" value="si">
+      <label for="novedades">Quiero recibir novedades sobre IA</label>
+    </div>
+
+    <br>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section> 
+<div> </div>
